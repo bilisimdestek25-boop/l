@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acı kahve | Kızlarağası Hanı İzmir</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header / Navigasyon -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo-container">
+                <img src="acikahvelogo.jpeg" alt="Acıkahve Logo" class="logo-img">
+                <div class="logo-text">
+                    <span class="brand-name">ACI KAHVE</span>
+                    <span class="sub-name">KIZLARAĞASI HANI</span>
+                </div>
+            </a>
+            
+            <div class="nav-right">
+                <button class="lang-btn" onclick="toggleLanguage()" id="langToggleBtn">EN</button>
+                <button class="mobile-toggle" aria-label="Menüyü Aç/Kapat" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-links">
+                    <li><a href="index.html#hero" class="active-link" data-key="nav-home">Ana Sayfa</a></li>
+                    <li><a href="index.html#tarihce" data-key="nav-history">Tarihçe</a></li>
+                    <li><a href="menu.html" data-key="nav-menu">Menümüz</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Bölümü -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-badge" data-key="hero-badge">📍 KIZLARAĞASI HANI - İZMİR</div>
+            <h1 data-key="hero-title">Geleneksel Lezzetin Tarihi Adresi</h1>
+            <p data-key="hero-desc">Kızlarağası Hanı'nın otantik atmosferinde, meşhur Türk kahvesi ve taze çay keyfi.</p>
+            <div class="hero-buttons">
+                <a href="menu.html" class="btn btn-primary" data-key="hero-btn-menu">Menümüzü İnceleyin</a>
+                <a href="#tarihce" class="btn btn-secondary" data-key="hero-btn-history">Tarihçemiz</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tarihçe Bölümü -->
+    <section class="section pattern-bg" id="tarihce">
+        <div class="container">
+            <div class="grid-2">
+                <div class="history-text">
+                    <span class="section-subtitle" data-key="history-sub">ASIRLIK MİRAS</span>
+                    <h2 class="section-title" data-key="history-title">Kızlarağası Hanı & Acı kahve</h2>
+                    <p data-key="history-p1">1744 yılında Hacı Beşir Ağa tarafından yaptırılan Kızlarağası Hanı, İzmir Kemeraltı Çarşısı'nın en gözde ve tarihi yapılarından biridir. Osmanlı mimarisinin görkemli bir örneği olan han, asırlar boyunca kervanların ve tüccarların uğrak noktası olmuştur.</p>
+                    <p data-key="history-p2">Acı kahve olarak, bu tarihi avlunun büyülü atmosferinde geleneksel Türk kahvesi kültürünü ve taze demlenmiş çay lezzetini misafirlerimize sunmaktan gurur duyuyoruz.</p>
+                    <div class="feature-box">
+                       
+                </div>
+                <div class="history-image">
+                    <img src="acikahvefotograf.jpeg" alt="Acıkahve Tarihi Atmosfer" class="img-responsive rounded-img shadow">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- İletişim Bölümü -->
+    <section class="section" id="iletisim">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title" data-key="contact-title">Konum</h2>
+            </div>
+            <div class="grid-2">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <h3>📍 <span data-key="c-addr-t">Adres</span></h3>
+                        <p>Acı Kahve Cafe, Konak, 871. Sk. No:19, 35250 Konak/İzmir, Türkiye</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <h3>⏰ <span data-key="c-hours-t">Çalışma Saatleri</span></h3>
+                        <p data-key="c-hours-d">Pazartesi-Cumartesi: 08.00-20.00
+                            (pazar günleri kapalıyız)
+                        </p>
+                    </div>
+                </div>
+                <div class="map-container rounded-img shadow">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3125.123!2d27.1311!3d38.4182!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14bbd8e1329cd5a5%3A0x6b8d4bb6727271e8!2sK%C4%B1zlara%C4%9Fas%C4%B1%20Han%C4%B1!5e0!3m2!1str!2str!4v1620000000000!5m2!1str!2str" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <h3>ACIKAHVE<span>.</span></h3>
+                <p data-key="footer-desc">Kızlarağası Hanı / Kemeraltı Çarşısı - Konak, İzmir</p>
+            </div>
+            <div class="footer-contact">
+                <h4 data-key="footer-contact-header">İletişim & Konum</h4>
+                <p>Email: <a href="mailto:info@acikahve.com">info@acikahve.com</a></p>
+                <p><span data-key="footer-address">Adres</span>: Kızlarağası Hanı İçi, Kemeraltı / İzmir</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p data-key="footer-rights">&copy; 2026 Acıkahve. Tüm hakları saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scriptler -->
+    <script>
+        const translations = {
+            tr: {
+                "nav-home": "Ana Sayfa",
+                "nav-history": "Tarihçe",
+                "nav-menu": "Menümüz",
+                "nav-contact": "İletişim",
+                "hero-badge": "📍 KIZLARAĞASI HANI - İZMİR",
+                "hero-title": "Geleneksel Lezzetin Tarihi Adresi",
+                "hero-desc": "Kızlarağası Hanı'nın otantik atmosferinde, köz ateşinde demlenmiş Türk kahvesi ve taze çay keyfi.",
+                "hero-btn-menu": "Menümüzü İnceleyin",
+                "hero-btn-history": "Tarihçemiz",
+                "history-sub": "ASIRLIK MİRAS",
+                "history-title": "Kızlarağası Hanı & Acıkahve",
+                "history-p1": "1744 yılında Hacı Beşir Ağa tarafından yaptırılan Kızlarağası Hanı, İzmir Kemeraltı Çarşısı'nın en gözde ve tarihi yapılarından biridir. Osmanlı mimarisinin görkemli bir örneği olan han, asırlar boyunca kervanların ve tüccarların uğrak noktası olmuştur.",
+                "history-p2": "Acıkahve olarak, bu tarihi avlunun büyülü atmosferinde geleneksel Türk kahvesi kültürünü ve taze demlenmiş çay lezzetini misafirlerimize sunmaktan gurur duyuyoruz.",
+                "hist-stat-1": "Hanın Kuruluşu",
+                "hist-stat-2": "Geleneksel Demleme",
+                "feat-head": "Neden Acıkahve?",
+                "feat-1-t": "Közde Türk Kahvesi",
+                "feat-1-d": "Geleneksel usullere uygun olarak, kıvamında ve tam lezzetinde sunulan Türk kahvesi.",
+                "feat-2-t": "Taze Çay & Bitki Çayları",
+                "feat-2-d": "Taze demlenen çayımız ve kış aylarının vazgeçilmezi bitki çayı çeşitlerimiz.",
+                "feat-3-t": "Otantik Atmosfer",
+                "feat-3-d": "Kızlarağası Hanı'nın tarihi avlusunda, tarihin dokusunu hissettiren huzurlu ortam.",
+                "contact-sub": "BİZE ULAŞIN",
+                "contact-title": "İletişim & Konum",
+                "c-addr-t": "Adres",
+                "c-email-t": "E-Posta",
+                "c-hours-t": "Çalışma Saatleri",
+                "c-hours-d": "Haftanın her günü: 08:30 - 19:30",
+                "footer-desc": "Kızlarağası Hanı / Kemeraltı Çarşısı - Konak, İzmir",
+                "footer-contact-header": "İletişim & Konum",
+                "footer-address": "Adres",
+                "footer-rights": "© 2026 Acıkahve. Tüm hakları saklıdır."
+            },
+            en: {
+                "nav-home": "Home",
+                "nav-history": "History",
+                "nav-menu": "Menu",
+                "nav-contact": "Contact",
+                "hero-badge": "📍 KIZLARAĞASI INN - IZMIR",
+                "hero-title": "Historic Address of Traditional Flavors",
+                "hero-desc": "Enjoy traditional Turkish coffee brewed over embers and fresh tea in the authentic atmosphere of Kızlarağası Inn.",
+                "hero-btn-menu": "View Our Menu",
+                "hero-btn-history": "Our History",
+                "history-sub": "CENTURIES OF HERITAGE",
+                "history-title": "Kızlarağası Inn & Acıkahve",
+                "history-p1": "Built in 1744 by Hacı Beşir Ağa, Kızlarağası Inn is one of the most prominent historic landmarks of Izmir's Kemeraltı Bazaar. As a magnificent example of Ottoman architecture, it served caravans and merchants for centuries.",
+                "history-p2": "As Acıkahve, we take pride in serving traditional Turkish coffee and freshly brewed tea in the magical courtyard of this historic inn.",
+                "hist-stat-1": "Established",
+                "hist-stat-2": "Traditional Brewing",
+                "feat-head": "Why Acıkahve?",
+                "feat-1-t": "Ember-Brewed Coffee",
+                "feat-1-d": "Traditional Turkish coffee brewed to perfection over hot embers.",
+                "feat-2-t": "Fresh Tea & Herbal Teas",
+                "feat-2-d": "Freshly brewed black tea and a wide range of comforting herbal teas.",
+                "feat-3-t": "Authentic Atmosphere",
+                "feat-3-d": "A peaceful environment in the historic courtyard of Kızlarağası Inn.",
+                "contact-sub": "GET IN TOUCH",
+                "contact-title": "Contact & Location",
+                "c-addr-t": "Address",
+                "c-email-t": "Email",
+                "c-hours-t": "Opening Hours",
+                "c-hours-d": "Everyday: 08:30 - 19:30",
+                "footer-desc": "Kızlarağası Inn / Kemeraltı Bazaar - Konak, Izmir",
+                "footer-contact-header": "Contact & Location",
+                "footer-address": "Address",
+                "footer-rights": "© 2026 Acıkahve. All rights reserved."
+            }
+        };
+
+        let currentLang = 'tr';
+
+        function toggleLanguage() {
+            currentLang = currentLang === 'tr' ? 'en' : 'tr';
+            document.querySelectorAll('[data-key]').forEach(elem => {
+                const key = elem.getAttribute('data-key');
+                if (translations[currentLang][key]) {
+                    elem.textContent = translations[currentLang][key];
+                }
+            });
+            document.getElementById('langToggleBtn').textContent = currentLang === 'tr' ? 'EN' : 'TR';
+        }
+
+        function toggleMenu() {
+            document.getElementById('navMenu').classList.toggle('active');
+        }
+    </script>
+</body>
+</html>
